@@ -1,7 +1,7 @@
 # EntryGraph Manifesto
 
-> We are building the operational memory of physical places.
-
+We are building the Destination Intelligence layer for the physical world. 
+powered by an operational memory maintained by communities.
 **Status:** Draft v0.1  
 **Last Updated:** 30 July 2026
 

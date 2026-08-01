@@ -1,4 +1,3 @@
-# Category
 
 EntryGraph is building the Destination Intelligence layer for the physical world.
 

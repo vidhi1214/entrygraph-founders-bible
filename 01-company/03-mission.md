@@ -1,6 +1,6 @@
 # Mission
 
-> Transform fragmented local knowledge into trusted operational intelligence for every physical place.
+> Transform fragmented local knowledge into trusted Destination Intelligence for every physical place.
 
 ## Our Mission
 
